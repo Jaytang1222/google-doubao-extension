@@ -1,0 +1,17 @@
+{
+  "name": "ai-chat-exporter",
+  "version": "1.0.0",
+  "description": "Chrome extension for exporting AI chat conversations",
+  "main": "background/background.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "chrome-extension",
+    "ai",
+    "chat",
+    "export"
+  ],
+  "author": "",
+  "license": "MIT"
+}

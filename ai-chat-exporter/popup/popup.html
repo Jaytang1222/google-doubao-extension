@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Chat Exporter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>AI Chat Exporter</h1>
+      <p class="subtitle">Export your AI conversations</p>
+    </header>
+
+    <div class="status-section">
+      <div class="status-card">
+        <div class="status-icon" id="statusIcon">⚪</div>
+        <div class="status-text">
+          <div class="status-title" id="statusTitle">Not Connected</div>
+          <div class="status-desc" id="statusDesc">Open a supported AI platform</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="actions-section">
+      <button class="btn btn-primary" id="exportBtn" disabled>
+        <span class="btn-icon">📥</span>
+        <span class="btn-text">Export Chat</span>
+      </button>
+      
+      <div class="format-selector">
+        <label for="formatSelect">Export Format:</label>
+        <select id="formatSelect" class="select-input">
+          <option value="json">JSON</option>
+          <option value="txt">TXT</option>
+          <option value="md" selected>Markdown</option>
+          <option value="csv">CSV</option>
+          <option value="html">HTML</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="info-section">
+      <div class="info-card">
+        <div class="info-label">Captured Messages</div>
+        <div class="info-value" id="messageCount">0</div>
+      </div>
+      <div class="info-card">
+        <div class="info-label">Platform</div>
+        <div class="info-value" id="platformName">-</div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <button class="btn btn-secondary btn-small" id="settingsBtn">⚙️ Settings</button>
+      <button class="btn btn-secondary btn-small" id="helpBtn">❓ Help</button>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
